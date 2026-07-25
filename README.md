@@ -17,7 +17,7 @@ Open `index.html` directly in a browser — no server or build process required.
 ## Notes
 
 - Styling is driven by CSS custom properties defined in `:root` in `styles.css` (colors, spacing scale, radius, nav height, max width). Reuse these variables rather than hardcoding new values so the palette/spacing stay consistent.
-- The enquiry form (`#enquiryForm`) submits to Formspree via `fetch()` as JSON. The `FORMSPREE_URL` in `script.js` is a placeholder and must be replaced with a real Formspree form ID before submissions will succeed.
+- The enquiry form (`#enquiryForm`) submits to FormSubmit.co via `fetch()` as JSON. The `FORM_ENDPOINT` in `script.js` points at `sharon.lim@hotmail.com` — no account/API key required, but the first submission triggers a one-time confirmation email that must be clicked before FormSubmit starts forwarding messages.
 - Client-side validation (required fields + email regex) happens before any network call.
 
 ## Deployment

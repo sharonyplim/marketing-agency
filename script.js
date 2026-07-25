@@ -1,5 +1,7 @@
-// TODO: replace with your real Formspree form ID (from https://formspree.io)
-const FORMSPREE_URL = "https://formspree.io/f/{YOUR_FORM_ID}";
+// Submissions are forwarded by FormSubmit.co (https://formsubmit.co) to sharon.lim@hotmail.com —
+// no account/API key required, but the first submission triggers a one-time confirmation email
+// that must be clicked before FormSubmit starts forwarding messages.
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/sharon.lim@hotmail.com";
 
 // ---------- Mobile nav toggle ----------
 const navToggle = document.getElementById("navToggle");
@@ -108,7 +110,7 @@ form.addEventListener("submit", async (e) => {
   setSubmitting(true);
 
   try {
-    const response = await fetch(FORMSPREE_URL, {
+    const response = await fetch(FORM_ENDPOINT, {
       method: "POST",
       headers: {
         Accept: "application/json",
