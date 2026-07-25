@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momentum Marketing Consultancy</title>
+  <meta name="description" content="Marketing That Moves the Needle — strategy, growth, and brand consultancy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo">Momentum</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#top" class="nav__link">Home</a>
+        <a href="#testimonials" class="nav__link">Testimonials</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <h1 class="hero__title">Marketing That Moves the Needle</h1>
+        <p class="hero__subtitle">
+          We partner with ambitious brands to build strategies that turn attention into revenue —
+          combining sharp positioning, data-driven campaigns, and creative that converts.
+        </p>
+        <a href="#contact" class="btn btn--primary" id="heroCta">Start the Conversation</a>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="section__inner">
+        <h2 class="section__title">What Our Clients Say</h2>
+        <p class="section__subtitle">Real results, from real partnerships.</p>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">
+              "Momentum rebuilt our entire go-to-market strategy in under a quarter. Pipeline
+              grew 3x and our sales team finally has qualified leads to work with."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="avatar" aria-hidden="true">JR</div>
+              <div class="testimonial-card__meta">
+                <span class="testimonial-card__name">Jamie Rowe</span>
+                <span class="testimonial-card__role">VP Marketing, Northwind Co.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">
+              "The clarity they brought to our brand positioning was worth the investment alone.
+              Six months later, our conversion rate has nearly doubled."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="avatar" aria-hidden="true">AL</div>
+              <div class="testimonial-card__meta">
+                <span class="testimonial-card__name">Ana Lindqvist</span>
+                <span class="testimonial-card__role">Founder, Bright Field Studio</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">
+              "Responsive, sharp, and genuinely invested in our growth. It feels like having a
+              senior marketing team on staff without the overhead."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="avatar" aria-hidden="true">DK</div>
+              <div class="testimonial-card__meta">
+                <span class="testimonial-card__name">David Kim</span>
+                <span class="testimonial-card__role">COO, Harbor & Co.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section__inner section__inner--narrow">
+        <h2 class="section__title">Let's Talk Growth</h2>
+        <p class="section__subtitle">Tell us a bit about your business and we'll be in touch within one business day.</p>
+
+        <form class="form" id="enquiryForm" novalidate>
+          <div class="form__row">
+            <label class="form__label" for="name">Name</label>
+            <input class="form__input" type="text" id="name" name="name" autocomplete="name" required />
+            <span class="form__error" id="nameError"></span>
+          </div>
+
+          <div class="form__row">
+            <label class="form__label" for="email">Email</label>
+            <input class="form__input" type="email" id="email" name="email" autocomplete="email" required />
+            <span class="form__error" id="emailError"></span>
+          </div>
+
+          <div class="form__row">
+            <label class="form__label" for="company">Company <span class="form__optional">(optional)</span></label>
+            <input class="form__input" type="text" id="company" name="company" autocomplete="organization" />
+          </div>
+
+          <div class="form__row">
+            <label class="form__label" for="message">Message</label>
+            <textarea class="form__input form__textarea" id="message" name="message" rows="5" required></textarea>
+            <span class="form__error" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary form__submit" id="submitBtn">
+            <span id="submitBtnText">Send Enquiry</span>
+          </button>
+
+          <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="section__inner">
+      <p>&copy; 2026 Momentum Marketing Consultancy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
