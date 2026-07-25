@@ -93,6 +93,44 @@ if (mobileCta && contactSection && heroSection && "IntersectionObserver" in wind
   ).observe(contactSection);
 }
 
+// ---------- WhatsApp widget ----------
+const WHATSAPP_NUMBER = "6591551654";
+const whatsappWidget = document.getElementById("whatsappWidget");
+const whatsappToggle = document.getElementById("whatsappToggle");
+const whatsappPanel = document.getElementById("whatsappPanel");
+const whatsappClose = document.getElementById("whatsappClose");
+
+if (whatsappWidget && whatsappToggle && whatsappPanel && whatsappClose) {
+  const setWhatsappOpen = (isOpen) => {
+    whatsappPanel.classList.toggle("is-open", isOpen);
+    whatsappPanel.setAttribute("aria-hidden", String(!isOpen));
+    whatsappToggle.setAttribute("aria-expanded", String(isOpen));
+  };
+
+  whatsappToggle.addEventListener("click", () => {
+    setWhatsappOpen(!whatsappPanel.classList.contains("is-open"));
+  });
+
+  whatsappClose.addEventListener("click", () => setWhatsappOpen(false));
+
+  document.addEventListener("click", (e) => {
+    if (!whatsappWidget.contains(e.target)) setWhatsappOpen(false);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setWhatsappOpen(false);
+  });
+
+  whatsappPanel.querySelectorAll(".whatsapp-widget__query").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const message = btn.dataset.message || "";
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener");
+      setWhatsappOpen(false);
+    });
+  });
+}
+
 // ---------- Enquiry form ----------
 const form = document.getElementById("enquiryForm");
 const submitBtn = document.getElementById("submitBtn");
@@ -154,6 +192,14 @@ function showStatus(message, type) {
   if (type) formStatus.classList.add(type === "success" ? "is-success" : "is-error");
 }
 
+function speakThankYou() {
+  if (!("speechSynthesis" in window)) return;
+  const utterance = new SpeechSynthesisUtterance(
+    "Thank you for your submission. We will get back to you in 3 business days."
+  );
+  window.speechSynthesis.speak(utterance);
+}
+
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
   showStatus("", null);
@@ -184,6 +230,7 @@ form.addEventListener("submit", async (e) => {
 
     if (response.ok) {
       showStatus("Thanks! Your message has been sent — we'll be in touch soon.", "success");
+      speakThankYou();
       form.reset();
     } else {
       showStatus("Something went wrong sending your message. Please try again.", "error");

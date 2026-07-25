@@ -242,6 +242,26 @@
     <a href="#contact" class="btn btn--invert">Claim It</a>
   </div>
 
+  <div class="whatsapp-widget" id="whatsappWidget">
+    <div class="whatsapp-widget__panel" id="whatsappPanel" role="dialog" aria-label="Chat with us on WhatsApp" aria-hidden="true">
+      <div class="whatsapp-widget__header">
+        <span>Chat with Momentum</span>
+        <button class="whatsapp-widget__close" id="whatsappClose" aria-label="Close chat">&times;</button>
+      </div>
+      <p class="whatsapp-widget__subtitle">Pick a question to get started on WhatsApp.</p>
+      <div class="whatsapp-widget__queries" id="whatsappQueries">
+        <button type="button" class="whatsapp-widget__query" data-message="Hi! I'd like to claim my free 30-minute growth audit.">I'd like a free growth audit</button>
+        <button type="button" class="whatsapp-widget__query" data-message="Hi! Can you tell me more about your marketing services and pricing?">Tell me about your services &amp; pricing</button>
+        <button type="button" class="whatsapp-widget__query" data-message="Hi! I have a quick question before getting in touch.">I have a quick question</button>
+      </div>
+    </div>
+    <button type="button" class="whatsapp-widget__toggle" id="whatsappToggle" aria-label="Chat with us on WhatsApp" aria-expanded="false" aria-controls="whatsappPanel">
+      <svg class="whatsapp-widget__icon" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16.004 3C9.377 3 4 8.373 4 15c0 2.31.66 4.463 1.8 6.293L4 29l7.9-1.75A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3Zm0 21.7c-1.98 0-3.822-.58-5.37-1.578l-.385-.246-4.69 1.04 1.007-4.57-.255-.397A9.63 9.63 0 0 1 5.32 15c0-5.888 4.79-10.68 10.684-10.68 5.888 0 10.68 4.792 10.68 10.68 0 5.89-4.792 10.68-10.68 10.68Zm5.86-8.006c-.32-.16-1.89-.933-2.183-1.04-.293-.107-.507-.16-.72.16-.213.32-.827 1.04-1.014 1.253-.187.213-.373.24-.693.08-.32-.16-1.35-.497-2.573-1.587-.95-.847-1.593-1.894-1.78-2.213-.187-.32-.02-.493.14-.653.144-.143.32-.373.48-.56.16-.187.213-.32.32-.533.107-.213.053-.4-.027-.56-.08-.16-.72-1.733-.986-2.373-.26-.626-.526-.54-.72-.55-.187-.008-.4-.01-.613-.01-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.666 0 1.573 1.147 3.093 1.307 3.307.16.213 2.253 3.44 5.46 4.826.763.33 1.36.527 1.825.674.767.244 1.465.21 2.017.128.615-.092 1.89-.773 2.157-1.52.267-.746.267-1.386.187-1.52-.08-.133-.293-.213-.613-.373Z" />
+      </svg>
+    </button>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
