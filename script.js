@@ -30,6 +30,69 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   });
 });
 
+// ---------- Scroll-reveal animation ----------
+// Classes are added here (not baked into the HTML) so content stays fully
+// visible if JavaScript fails to load or IntersectionObserver is unsupported.
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (!prefersReducedMotion && "IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.2, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  document.querySelectorAll(".reveal").forEach((el) => {
+    el.classList.add("reveal-pending");
+    revealObserver.observe(el);
+  });
+
+  document.querySelectorAll(".section-divider").forEach((el) => {
+    el.classList.add("enso--pending");
+    revealObserver.observe(el);
+  });
+}
+
+// ---------- Sticky mobile CTA ----------
+const mobileCta = document.getElementById("mobileCta");
+const contactSection = document.getElementById("contact");
+const heroSection = document.getElementById("home");
+
+if (mobileCta && contactSection && heroSection && "IntersectionObserver" in window) {
+  let pastHero = false;
+  let atContact = false;
+
+  const updateMobileCta = () => {
+    mobileCta.classList.toggle("is-visible", pastHero && !atContact);
+  };
+
+  new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        pastHero = !entry.isIntersecting;
+        updateMobileCta();
+      });
+    },
+    { threshold: 0 }
+  ).observe(heroSection);
+
+  new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        atContact = entry.isIntersecting;
+        updateMobileCta();
+      });
+    },
+    { threshold: 0.15 }
+  ).observe(contactSection);
+}
+
 // ---------- Enquiry form ----------
 const form = document.getElementById("enquiryForm");
 const submitBtn = document.getElementById("submitBtn");
@@ -82,7 +145,7 @@ function validateForm() {
 
 function setSubmitting(isSubmitting) {
   submitBtn.disabled = isSubmitting;
-  submitBtnText.textContent = isSubmitting ? "Sending…" : "Send Enquiry";
+  submitBtnText.textContent = isSubmitting ? "Sending…" : "Claim My Free Audit";
 }
 
 function showStatus(message, type) {

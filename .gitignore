@@ -1,1 +1,7 @@
 .playwright-mcp/
+
+# Local Claude Code tooling (installed skills, MCP config) — not part of the site
+.agents/
+.claude/
+.mcp.json
+skills-lock.json

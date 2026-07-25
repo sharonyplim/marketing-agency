@@ -3,12 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Momentum Marketing Consultancy</title>
-  <meta name="description" content="Marketing That Moves the Needle — strategy, growth, and brand consultancy." />
+  <title>Momentum Marketing Consultancy | B2B Growth &amp; Brand Strategy</title>
+  <meta name="description" content="Momentum helps ambitious B2B brands grow with sharp positioning, data-driven campaigns, and conversion-focused creative. Claim a free growth audit today." />
+  <meta name="theme-color" content="#111111" />
+  <link rel="canonical" href="https://sharonyplim.github.io/marketing-agency/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Momentum Marketing Consultancy" />
+  <meta property="og:title" content="Momentum Marketing Consultancy | B2B Growth &amp; Brand Strategy" />
+  <meta property="og:description" content="Marketing that moves the needle — strategy, growth, and brand consultancy for ambitious B2B brands. Claim your free growth audit." />
+  <meta property="og:url" content="https://sharonyplim.github.io/marketing-agency/" />
+  <meta property="og:image" content="https://sharonyplim.github.io/marketing-agency/screenshot.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Momentum Marketing Consultancy | B2B Growth &amp; Brand Strategy" />
+  <meta name="twitter:description" content="Marketing that moves the needle — strategy, growth, and brand consultancy for ambitious B2B brands. Claim your free growth audit." />
+  <meta name="twitter:image" content="https://sharonyplim.github.io/marketing-agency/screenshot.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Momentum Marketing Consultancy",
+    "description": "Marketing strategy and growth consultancy helping ambitious B2B brands turn attention into revenue through positioning, data-driven campaigns, and conversion-focused creative.",
+    "url": "https://sharonyplim.github.io/marketing-agency/",
+    "image": "https://sharonyplim.github.io/marketing-agency/screenshot.png"
+  }
+  </script>
 </head>
 <body>
 
@@ -23,30 +50,55 @@
       <nav class="nav__links" id="navLinks">
         <a href="#top" class="nav__link">Home</a>
         <a href="#testimonials" class="nav__link">Testimonials</a>
-        <a href="#contact" class="nav__link">Contact</a>
+        <a href="#audit" class="nav__link">Free Audit</a>
+        <a href="#contact" class="nav__link nav__link--cta">Contact</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero" id="home">
+      <span class="hero__glyph" aria-hidden="true">動</span>
       <div class="hero__content">
+        <span class="eyebrow hero__eyebrow">B2B Marketing Consultancy</span>
         <h1 class="hero__title">Marketing That Moves the Needle</h1>
         <p class="hero__subtitle">
           We partner with ambitious brands to build strategies that turn attention into revenue —
           combining sharp positioning, data-driven campaigns, and creative that converts.
         </p>
-        <a href="#contact" class="btn btn--primary" id="heroCta">Start the Conversation</a>
+        <a href="#contact" class="btn btn--invert" id="heroCta">Claim Your Free Growth Audit</a>
+        <p class="hero__note">No cost. No pressure. Just clarity on your next move.</p>
+      </div>
+    </section>
+
+    <section class="stats reveal" aria-label="Results">
+      <div class="section__inner">
+        <div class="stat">
+          <p class="stat__number">3×</p>
+          <p class="stat__label">Average pipeline growth</p>
+        </div>
+        <div class="stat">
+          <p class="stat__number">~2×</p>
+          <p class="stat__label">Average conversion lift</p>
+        </div>
+        <div class="stat">
+          <p class="stat__number">1 day</p>
+          <p class="stat__label">Average response time</p>
+        </div>
       </div>
     </section>
 
     <section class="testimonials" id="testimonials">
       <div class="section__inner">
+        <div class="section-divider">
+          <svg class="enso" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="24" /></svg>
+        </div>
+        <span class="eyebrow eyebrow--center">Client Results</span>
         <h2 class="section__title">What Our Clients Say</h2>
         <p class="section__subtitle">Real results, from real partnerships.</p>
 
         <div class="testimonial-grid">
-          <article class="testimonial-card">
+          <article class="testimonial-card reveal">
             <p class="testimonial-card__quote">
               "Momentum rebuilt our entire go-to-market strategy in under a quarter. Pipeline
               grew 3x and our sales team finally has qualified leads to work with."
@@ -60,7 +112,7 @@
             </div>
           </article>
 
-          <article class="testimonial-card">
+          <article class="testimonial-card reveal">
             <p class="testimonial-card__quote">
               "The clarity they brought to our brand positioning was worth the investment alone.
               Six months later, our conversion rate has nearly doubled."
@@ -74,7 +126,7 @@
             </div>
           </article>
 
-          <article class="testimonial-card">
+          <article class="testimonial-card reveal">
             <p class="testimonial-card__quote">
               "Responsive, sharp, and genuinely invested in our growth. It feels like having a
               senior marketing team on staff without the overhead."
@@ -83,7 +135,7 @@
               <div class="avatar" aria-hidden="true">DK</div>
               <div class="testimonial-card__meta">
                 <span class="testimonial-card__name">David Kim</span>
-                <span class="testimonial-card__role">COO, Harbor & Co.</span>
+                <span class="testimonial-card__role">COO, Harbor &amp; Co.</span>
               </div>
             </div>
           </article>
@@ -91,41 +143,90 @@
       </div>
     </section>
 
+    <section class="lead-magnet" id="audit">
+      <div class="section__inner">
+        <div class="section-divider">
+          <svg class="enso" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="24" /></svg>
+        </div>
+        <div class="lead-magnet__body">
+          <div class="reveal">
+            <span class="eyebrow">Free For Ambitious Brands</span>
+            <h2 class="section__title">Claim Your Free 30-Minute Growth Audit</h2>
+            <p class="section__subtitle">
+              In one focused session, we'll pinpoint the single biggest lever to grow your
+              pipeline this quarter — no obligation, no fluff.
+            </p>
+          </div>
+          <div class="reveal">
+            <ul class="lead-magnet__list">
+              <li><span class="lead-magnet__mark" aria-hidden="true">一</span> A review of your current positioning and messaging</li>
+              <li><span class="lead-magnet__mark" aria-hidden="true">二</span> Three data-backed growth opportunities specific to your business</li>
+              <li><span class="lead-magnet__mark" aria-hidden="true">三</span> A clear next step you can act on immediately — with or without us</li>
+            </ul>
+            <div class="lead-magnet__cta">
+              <a href="#contact" class="btn btn--invert">Claim My Free Audit</a>
+              <p class="lead-magnet__note">Limited to a handful of new audits each month.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="contact" id="contact">
       <div class="section__inner section__inner--narrow">
+        <span class="eyebrow eyebrow--center">Get Started</span>
         <h2 class="section__title">Let's Talk Growth</h2>
         <p class="section__subtitle">Tell us a bit about your business and we'll be in touch within one business day.</p>
 
-        <form class="form" id="enquiryForm" novalidate>
-          <div class="form__row">
-            <label class="form__label" for="name">Name</label>
-            <input class="form__input" type="text" id="name" name="name" autocomplete="name" required />
-            <span class="form__error" id="nameError"></span>
+        <div class="contact__layout">
+          <form class="form" id="enquiryForm" novalidate>
+            <div class="form__row">
+              <label class="form__label" for="name">Name</label>
+              <input class="form__input" type="text" id="name" name="name" autocomplete="name" required />
+              <span class="form__error" id="nameError"></span>
+            </div>
+
+            <div class="form__row">
+              <label class="form__label" for="email">Email</label>
+              <input class="form__input" type="email" id="email" name="email" autocomplete="email" required />
+              <span class="form__error" id="emailError"></span>
+            </div>
+
+            <div class="form__row">
+              <label class="form__label" for="company">Company <span class="form__optional">(optional)</span></label>
+              <input class="form__input" type="text" id="company" name="company" autocomplete="organization" />
+            </div>
+
+            <div class="form__row">
+              <label class="form__label" for="message">Message</label>
+              <textarea class="form__input form__textarea" id="message" name="message" rows="5" required placeholder="Tell us about your business and what you'd like the audit to focus on."></textarea>
+              <span class="form__error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary form__submit" id="submitBtn">
+              <span id="submitBtnText">Claim My Free Audit</span>
+            </button>
+            <p class="form__trust">No spam. We reply within one business day.</p>
+
+            <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="faq">
+            <p class="faq__title">Common Questions</p>
+            <details class="faq__item">
+              <summary>Is the audit really free?<span class="faq__icon" aria-hidden="true">+</span></summary>
+              <p>Yes. There's no cost and no catch — we use it to understand your business and show you exactly how we think.</p>
+            </details>
+            <details class="faq__item">
+              <summary>What happens after I submit the form?<span class="faq__icon" aria-hidden="true">+</span></summary>
+              <p>We'll reply within one business day to schedule your 30-minute audit call at a time that works for you.</p>
+            </details>
+            <details class="faq__item">
+              <summary>Is there any obligation to work with Momentum?<span class="faq__icon" aria-hidden="true">+</span></summary>
+              <p>None. You'll walk away with a clear next step whether or not we ever work together.</p>
+            </details>
           </div>
-
-          <div class="form__row">
-            <label class="form__label" for="email">Email</label>
-            <input class="form__input" type="email" id="email" name="email" autocomplete="email" required />
-            <span class="form__error" id="emailError"></span>
-          </div>
-
-          <div class="form__row">
-            <label class="form__label" for="company">Company <span class="form__optional">(optional)</span></label>
-            <input class="form__input" type="text" id="company" name="company" autocomplete="organization" />
-          </div>
-
-          <div class="form__row">
-            <label class="form__label" for="message">Message</label>
-            <textarea class="form__input form__textarea" id="message" name="message" rows="5" required></textarea>
-            <span class="form__error" id="messageError"></span>
-          </div>
-
-          <button type="submit" class="btn btn--primary form__submit" id="submitBtn">
-            <span id="submitBtnText">Send Enquiry</span>
-          </button>
-
-          <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
-        </form>
+        </div>
       </div>
     </section>
   </main>
@@ -135,6 +236,11 @@
       <p>&copy; 2026 Momentum Marketing Consultancy. All rights reserved.</p>
     </div>
   </footer>
+
+  <div class="mobile-cta" id="mobileCta">
+    <span class="mobile-cta__text">Free 30-min growth audit</span>
+    <a href="#contact" class="btn btn--invert">Claim It</a>
+  </div>
 
   <script src="script.js"></script>
 </body>
