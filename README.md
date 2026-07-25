@@ -2,6 +2,8 @@
 
 A single-page marketing consultancy website. Static HTML/CSS/JS with no framework, build step, or package manager.
 
+![Screenshot of the Momentum Marketing Consultancy site](screenshot.png)
+
 ## Structure
 
 - `index.html` — all markup: sticky nav, hero, testimonials, enquiry form, footer
